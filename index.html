@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music button</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="nav-tabs">
+            <button class="tab-btn active" data-target="piano-view">Piano</button>
+            <button class="tab-btn" data-target="drum-view">Drum Pad</button>
+        </div>
+        <div class="controls">
+            <button id="record-btn" class="control-btn">Record</button>
+            <button id="stop-btn" class="control-btn" disabled>Stop</button>
+            <button id="play-btn" class="control-btn" disabled>Play</button>
+            <div id="status-indicator" class="status"></div>
+        </div>
+        <div id="piano-view" class="view active">
+            <div class="piano-wrapper">
+                <button class="key white" data-sound="key01" data-key="a">A</button>
+                <button class="key white" data-sound="key03" data-key="s">S</button>
+                <button class="key white" data-sound="key05" data-key="d">D</button>
+                <button class="key white" data-sound="key06" data-key="f">F</button>
+                <button class="key white" data-sound="key08" data-key="g">G</button>
+                <button class="key white" data-sound="key10" data-key="h">H</button>
+                <button class="key white" data-sound="key12" data-key="j">J</button>
+                <button class="key white" data-sound="key13" data-key="k">K</button>
+                <button class="key white" data-sound="key15" data-key="l">L</button>
+                <button class="key white" data-sound="key17" data-key=";">;</button>
+                <button class="key white" data-sound="key18" data-key="'">'</button>
+                <button class="key white" data-sound="key20" data-key="enter">Enter</button>
+                <button class="key white" data-sound="key22" data-key="shift">Shift</button>
+                <button class="key white" data-sound="key24" data-key="z">Z</button>
+                <button class="key black" data-sound="key02" data-key="w" style="left: 45px;">W</button>
+                <button class="key black" data-sound="key04" data-key="e" style="left: 105px;">E</button>
+                <button class="key black" data-sound="key07" data-key="t" style="left: 225px;">T</button>
+                <button class="key black" data-sound="key09" data-key="y" style="left: 285px;">Y</button>
+                <button class="key black" data-sound="key11" data-key="u" style="left: 345px;">U</button>
+                <button class="key black" data-sound="key14" data-key="o" style="left: 465px;">O</button>
+                <button class="key black" data-sound="key16" data-key="p" style="left: 525px;">P</button>
+                <button class="key black" data-sound="key19" data-key="[" style="left: 645px;">[</button>
+                <button class="key black" data-sound="key21" data-key="]" style="left: 705px;">]</button>
+                <button class="key black" data-sound="key23" data-key="\" style="left: 765px;">\</button>
+            </div>
+        </div>
+        <div id="drum-view" class="view">
+            <div class="drum-grid">
+                <button class="drum-pad" data-key="1" data-sound="key01">1</button>
+                <button class="drum-pad" data-key="2" data-sound="key02">2</button>
+                <button class="drum-pad" data-key="3" data-sound="key03">3</button>
+                <button class="drum-pad" data-key="4" data-sound="key04">4</button>
+                <button class="drum-pad" data-key="5" data-sound="key05">5</button>
+                <button class="drum-pad" data-key="6" data-sound="key06">6</button>
+                <button class="drum-pad" data-key="7" data-sound="key07">7</button>
+                <button class="drum-pad" data-key="8" data-sound="key08">8</button>
+                <button class="drum-pad" data-key="9" data-sound="key09">9</button>
+                <button class="drum-pad" data-key="0" data-sound="key10">0</button>
+                <button class="drum-pad" data-key="-" data-sound="key11">-</button>
+                <button class="drum-pad" data-key="=" data-sound="key12">=</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
